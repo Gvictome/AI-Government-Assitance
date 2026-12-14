@@ -24,7 +24,7 @@ st.set_page_config(
 # =====================================================
 # OPENAI SETUP
 # =====================================================
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 client = OpenAI(api_key=OPENAI_API_KEY)
 
 # =====================================================
